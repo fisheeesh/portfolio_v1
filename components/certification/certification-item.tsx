@@ -1,5 +1,5 @@
-import { statClassName } from "@/data/config";
 import { Reveal } from "../shared/reveal";
+import { TechTag } from "../shared/tech-tag";
 
 interface Props {
     title: string,
@@ -48,14 +48,12 @@ export const CertificationItem = ({
                 </Reveal>
             </div>
             <Reveal>
-                <p className="">{description}</p>
+                <p className="md:text-justify">{description}</p>
             </Reveal>
             <Reveal>
-                <div className="flex flex-wrap">
+                <div className="flex flex-wrap gap-2 pt-1">
                     {tech.map((item) => (
-                        <span key={item} className={statClassName}>
-                            {item}
-                        </span>
+                        <TechTag key={item} name={item} />
                     ))}
                 </div>
             </Reveal>

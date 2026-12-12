@@ -1,19 +1,20 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { JSX, useState } from "react";
+import { useState } from "react";
 import { createPortal } from "react-dom";
 import { AiFillGithub } from "react-icons/ai";
 import { BsGlobe } from "react-icons/bs";
 import { MdClose } from "react-icons/md";
+import { RichText } from "./rich-text";
 
 interface Props {
-    modal: JSX.Element;
+    modal: string;
     link: string;
     setIsOpen: Function;
     isOpen: boolean;
     img: string;
     title: string;
-    code: string;
+    code?: string;
     tech: string[];
 }
 
@@ -57,17 +58,19 @@ export const Modal = ({
                 <div className="p-6 space-y-4">
                     <h4 id="modal-title" className="text-2xl md:text-3xl font-bold ">{title}</h4>
                     <div className="flex flex-wrap font-medium gap-2 text-brand md:text-lg">{tech.join(" - ")}</div>
-                    <div className="flex flex-col gap-[1.2rem]">{modal}</div>
+                    <RichText text={modal} className="space-y-6" />
                     <div className="">
                         <p className="font-bold text-2xl mb-[0.8rem]">
                             Links<span className="text-brand">.</span>
                         </p>
                         <div className="flex flex-row justify-between">
                             <div className="flex items-center gap-[1.5rem]">
-                                <a className="flex items-center gap-[0.4rem] font-medium text-brand opacity-100 duration-200 hover:opacity-80" target="_blank" rel="nofollow" href={code} title="GitHub" aria-label="View Code">
-                                    <AiFillGithub size="1.8rem" aria-hidden="true" />
-                                    Code
-                                </a>
+                                {code && (
+                                    <a className="flex items-center gap-[0.4rem] font-medium text-brand opacity-100 duration-200 hover:opacity-80" target="_blank" rel="nofollow" href={code} title="GitHub" aria-label="View Code">
+                                        <AiFillGithub size="1.8rem" aria-hidden="true" />
+                                        Code
+                                    </a>
+                                )}
                                 <a className="flex items-center gap-[0.4rem] font-medium text-brand opacity-100 duration-200 hover:opacity-80" target="_blank" rel="nofollow" href={link} title="Demo" aria-label="View Website">
                                     <BsGlobe size="1.5rem" aria-hidden="true" />
                                     Demo

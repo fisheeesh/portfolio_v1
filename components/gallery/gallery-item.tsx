@@ -1,5 +1,5 @@
 import { motion, useAnimation, useInView } from "framer-motion";
-import { JSX, useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { AiFillGithub } from "react-icons/ai";
 import { BsGlobe } from "react-icons/bs";
 import { Modal } from "../shared/modal";
@@ -7,11 +7,11 @@ import { Reveal } from "../shared/reveal";
 import Image from "next/image";
 
 type Props = {
-    modal: JSX.Element;
+    modal: string;
     link: string;
     img: string;
     title: string;
-    code: string;
+    code?: string;
     tech: string[];
 };
 
@@ -71,9 +71,11 @@ export const GalleryItem = ({ modal, link, img, title, code, tech }: Props) => {
                             <h3 className="cursor-default font-bold text-[1.5rem] shrink-0 [max-width:calc(100%-150px)] opacity-65 transition duration-200 hover:opacity-100">{title}</h3>
                             <div className="w-full h-0.5 opacity-30 bg-gray-400" />
 
-                            <a className="opacity-75 transition-opacity duration-200 hover:opacity-100" href={code} target="_blank" rel="nofollow" title="GitHub" aria-label="View Code">
-                                <AiFillGithub size="2rem" aria-hidden="true" />
-                            </a>
+                            {code && (
+                                <a className="opacity-75 transition-opacity duration-200 hover:opacity-100" href={code} target="_blank" rel="nofollow" title="GitHub" aria-label="View Code">
+                                    <AiFillGithub size="2rem" aria-hidden="true" />
+                                </a>
+                            )}
 
                             <a className="opacity-75 transition-opacity duration-200 hover:opacity-100" href={link} target="_blank" rel="nofollow" title="Demo" aria-label="View Website">
                                 <BsGlobe size="1.7rem" aria-hidden="true" />

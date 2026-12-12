@@ -1,5 +1,6 @@
-import { statClassName } from "@/data/config";
 import { Reveal } from "../shared/reveal";
+import { RichText } from "../shared/rich-text";
+import { TechTag } from "../shared/tech-tag";
 
 interface Props {
     title: string,
@@ -39,14 +40,12 @@ export const ExperienceItem = ({
                 </Reveal>
             </div>
             <Reveal>
-                <p className="">{description}</p>
+                <RichText text={description} className="space-y-3 md:text-justify" />
             </Reveal>
             <Reveal>
-                <div className="flex flex-wrap">
+                <div className="flex flex-wrap gap-2 pt-1">
                     {tech.map((item) => (
-                        <span key={item} className={statClassName}>
-                            {item}
-                        </span>
+                        <TechTag key={item} name={item} />
                     ))}
                 </div>
             </Reveal>
