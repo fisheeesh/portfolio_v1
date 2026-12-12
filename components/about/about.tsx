@@ -14,18 +14,18 @@ const About = () => {
                 <div className="grid grid-cols-[1fr_360px] gap-6 max-[992px]:grid-cols-1">
                     <div>
                         <Reveal>
-                            <p className="mb-6 text-[15px] sm:text-base first-letter:bg-brand first-letter:text-white first-letter:rounded first-letter:mr-2 first-letter:p-[6px] sm:first-letter:text-[1.4rem] first-letter:text-[1.3rem] first-letter:font-bold first-letter:float-left">
-                                Hello there! Name&apos;s Swam Yi Phyo, a full-stack developer who genuinely likes building things I can be proud of. I care about clean code, minimalist UI, and shipping stuff that actually works in production, not just demos. Most of my time goes into figuring out the right way to solve a problem before writing a single line, then building it out so it&apos;s fast, scalable, and clean across every device.
+                            <p className="mb-6 text-[15px] sm:text-base md:text-justify first-letter:bg-brand first-letter:text-white first-letter:rounded first-letter:mr-2 first-letter:p-[6px] sm:first-letter:text-[1.4rem] first-letter:text-[1.3rem] first-letter:font-bold first-letter:float-left">
+                                Hello there! Name&apos;s Swam Yi Phyo, and I&apos;m a full-stack developer who genuinely loves building things worth being proud of. I care about clean code, minimalist UI, and shipping stuff that actually works in production, not just in demos. Most of my time goes into figuring out the right way to solve a problem before writing a single line, then building it so it&apos;s fast, scalable, and polished on every device.
                             </p>
                         </Reveal>
                         <Reveal>
-                            <p className="mb-6 text-[15px] sm:text-base">
-                                On the frontend I lean on <strong>React</strong> and <strong>Next.js</strong> with TypeScript, and on the backend I work mostly with <strong>FastAPI </strong> and Node.js. I also work a lot with agentic coding these days, wiring up AI tools and harnesses to move faster and offload the grunt work while I focus on architecture and the hard decisions. Having built real enterprise systems and built a lot alongside AI, big and complex is right where I want to be.
+                            <p className="mb-6 text-[15px] sm:text-base md:text-justify">
+                                On the frontend I lean on <strong>React</strong> and <strong>Next.js</strong> with TypeScript, and on the backend I work mostly with <strong>FastAPI</strong> and <strong>Node.js</strong>. I also work a lot with agentic coding these days, wiring up AI tools and harnesses to move faster and offload the grunt work while I focus on architecture and the hard decisions. After shipping real enterprise systems and building a lot alongside AI, big and complex is where I feel most at home.
                             </p>
                         </Reveal>
                         <Reveal>
-                            <p className="mb-6 text-[15px] sm:text-base max-[480px]:text-left">
-                                Outside of code, I&apos;m into golf to keep my head clear, and I&apos;m a big Naruto guy. Chasing progress like it&apos;s the only option, so let&apos;s connect and build something worth building.
+                            <p className="mb-6 text-[15px] sm:text-base md:text-justify max-[480px]:text-left">
+                                Outside of code, golf keeps my head clear, and I&apos;m a big Naruto guy. I chase progress like it&apos;s the only option, so let&apos;s connect and build something worth shipping.
                             </p>
                         </Reveal>
                         <Reveal>
