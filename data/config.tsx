@@ -53,6 +53,26 @@ export const experiences = [
 
 export const certification = [
     {
+        title: "100 Days of DevOps",
+        school: "KodeKloud",
+        date: "December 2026 - 100 days",
+        link: "https://github.com/fisheeesh/100-days-of-devops",
+        description:
+            "Completed KodeKloud's 100 Days of DevOps challenge, one hands-on lab a day. Got confident on the Linux command line, hardening SSH access, configuring firewalls and running web, app and database servers behind an Nginx load balancer, with Git for branching, rebasing and conflict resolution. Built Docker images and Compose stacks, then deployed and debugged Kubernetes workloads with rolling updates, volumes and secrets. Automated jobs and pipelines in Jenkins, configured servers with Ansible playbooks and roles, and took first steps provisioning AWS with Terraform. Turned all 100 days into an open guide for anyone stuck on the same labs.",
+        tech: [
+            "Linux",
+            "Bash",
+            "Git",
+            "Docker",
+            "Kubernetes",
+            "Jenkins",
+            "Ansible",
+            "Terraform",
+            "AWS",
+            "Nginx",
+        ],
+    },
+    {
         title: "Full-Stack Developer Class",
         school: "CodeCafe Lab",
         date: "August 2025 - 300 hours",
