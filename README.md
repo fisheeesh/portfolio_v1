@@ -1,5 +1,5 @@
 <a href="https://www.syp.dev" target="_blank" rel="noopener noreferrer">
-  <img src="./public/assets/preview.png" alt="Preview" />
+  <img src=".github/assets/banner.png" alt="Swam Yi Phyo: Grinding every day, ဘဝအတွက် နားရက်မရှိ. A manga-style panel with the avatar, speed lines and the words SCHYEAH!! and syp.dev" width="100%" />
 </a>
 
 ## 📋 Table of Contents
@@ -41,3 +41,5 @@ This is my personal developer portfolio built with Next.js, styled using Tailwin
 ## ⚖️ License
 
 This project is licensed under the [MIT License](LICENSE).
+
+The banner is a snapshot of the share image (`app/opengraph-image.tsx`). Regenerate it after changing that image.

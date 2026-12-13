@@ -343,6 +343,17 @@ export const galleryShowCases = [
             The fraud detection side was the part I enjoyed the most. I engineered **more than 60 features** from timing patterns, amounts and each customer's 90-day history, and learned about data leakage the hard way when I caught training rows peeking at transactions that happened after them. I also hit a sneaky train/serve skew bug where live scoring encoded features differently from training, so the model was basically seeing different data in production, and fixing it taught me to share one encoding step between both. On the DevOps side, I wrote multi-stage Dockerfiles that build Python wheels in one stage and copy them into a slim runtime image to keep it light, set up separate development and production Docker Compose stacks with Mailpit and Flower locally and Traefik with automatic Let's Encrypt HTTPS in production, managed the database with Alembic migrations, and automated the everyday jobs with a Makefile and a bash deploy script. I documented the whole API with a Postman collection and an architecture diagram so anyone can clone it and try it out. NextGen Bank taught me that a real backend isn't just about making endpoints work, it's about making them __safe, traceable and ready for production__, and it made me so much more confident building APIs where a mistake costs real money 🤩`,
     },
     {
+        cat: "All, Next",
+        title: "My Portfolio",
+        img: "/gallery/portfolio-v3.webp",
+        code: "https://github.com/fisheeesh/syp-portfolio",
+        link: "https://www.syp.dev",
+        tech: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
+        modal: `🌐 This is my personal developer portfolio built with Next.js, styled using Tailwind CSS. It highlights my skills, projects, and certifications with a focus on smooth user interaction using libraries like Framer Motion, React Scroll, and React Type Animation.
+
+            It represents my current learning, clean code habits, and visual preferences as a developer.`,
+    },
+    {
         cat: "All, React",
         title: "LitLibrary",
         img: "/gallery/lit-library.webp",
@@ -385,17 +396,6 @@ export const galleryShowCases = [
         modal: `🖥️ A clean and efficient Hotel Management Dashboard built with React, Supabase, React Query, and Recharts. It enables staff to manage bookings, check-ins, cabins, guest records, and hotel settings with features like role-based access control, filtering, pagination, and data validation for smooth handling of large datasets. The dashboard uses Recharts to visualize **booking stats, occupancy trends, and revenue**, providing actionable insights. Real-time sync with Supabase ensures up-to-date information and a responsive interface.
 
             **React Query’s caching** optimizes performance by minimizing repeated data fetching and instantly displaying cached results. This __reduces server load__ and keeps data fresh automatically, so staff always see the latest booking and occupancy updates *without needing manual refreshes*.`,
-    },
-    {
-        cat: "All, Next",
-        title: "My Portfolio",
-        img: "/gallery/portfolio-v2.webp",
-        code: "https://github.com/fisheeesh/syp-portfolio",
-        link: "https://www.syp.dev",
-        tech: ["Next.js", "TypeScript", "Tailwind", "Framer Motion"],
-        modal: `🌐 This is my personal developer portfolio built with Next.js, styled using Tailwind CSS. It highlights my skills, projects, and certifications with a focus on smooth user interaction using libraries like Framer Motion, React Scroll, and React Type Animation.
-
-            It represents my current learning, clean code habits, and visual preferences as a developer.`,
     },
     {
         cat: "All, Vue",
