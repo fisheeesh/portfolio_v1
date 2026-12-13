@@ -19,6 +19,9 @@ const cspHeader = `
 /** @type {import('next').NextConfig} */
 const nextConfig: NextConfig = {
   reactStrictMode: true,
+  images: {
+    unoptimized: true,
+  },
   async headers() {
     return [
       {
