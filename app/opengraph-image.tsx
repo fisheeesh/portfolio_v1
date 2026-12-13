@@ -38,7 +38,7 @@ function MangaPanel({ height: h, avatar, tagline }: { height: number; avatar: st
     const left = `24,24 624,24 540,${bottom} 24,${bottom}`;
     const right = `640,24 1176,24 1176,${bottom} 556,${bottom}`;
     const cx = 900;
-    const cy = h / 2 + 15;
+    const cy = h / 2 + 55;
     const tagHeight = 27;
     const tagWidth = Math.round((tagHeight * TAGLINE.width) / TAGLINE.height);
     const lines = Array.from({ length: 110 }).map((_, i) => {
@@ -83,7 +83,7 @@ function MangaPanel({ height: h, avatar, tagline }: { height: number; avatar: st
                 <polygon points={right} fill="none" stroke={INK} strokeWidth={7} />
             </svg>
             <div style={{ position: "absolute", left: 710, top: cy - 190, width: 380, height: 380, display: "flex", backgroundImage: `url(${avatar})`, backgroundSize: "380px 380px", backgroundRepeat: "no-repeat" }} />
-            <div style={{ position: "absolute", left: 862, top: 70, display: "flex", transform: "rotate(-10deg)", fontSize: 72, color: BRAND, WebkitTextStroke: `3px ${INK}`, letterSpacing: 2 }}>
+            <div style={{ position: "absolute", left: 868, top: 62 + shift, display: "flex", transform: "rotate(-10deg)", fontSize: 70, color: BRAND, WebkitTextStroke: `3px ${INK}`, letterSpacing: 2 }}>
                 SCHYEAH!!
             </div>
             <div style={{ position: "absolute", left: 60, top: 60, display: "flex", alignItems: "center", gap: 9, padding: "8px 16px", background: "#ffffff", border: `4px solid ${INK}`, fontFamily: "Poppins", fontWeight: 700, fontSize: 17, color: INK, letterSpacing: 0.5 }}>

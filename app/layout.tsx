@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.syp.dev"),
   title: "Swam Yi Phyo",
   description:
-    "A passionate full-stack developer focused on building SEO-friendly, responsive, and scalable web applications using React, Next.js, and Spring Boot. With a self-driven mindset and strong communication skills, he delivers clean, user-centered digital experiences.",
+    "Swam Yi Phyo is a full-stack software engineer who builds complete products, from system design and APIs to data pipelines, interfaces and deployment.",
   icons: {
     icon: "/assets/favicon.ico",
   },
