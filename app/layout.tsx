@@ -4,7 +4,7 @@ import "./globals.css";
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["200", "300", "400", "500", "700"],
+  weight: ["400", "500", "700"],
   style: ["normal", "italic"],
   display: "swap",
   variable: "--font-poppins",
@@ -18,7 +18,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.syp.dev"),
-  title: "Swam Yi Phyo",
+  title: "Swam Yi Phyo | Full-Stack Developer",
   description:
     "Swam Yi Phyo is a full-stack software engineer who builds complete products, from system design and APIs to data pipelines, interfaces and deployment.",
   icons: {

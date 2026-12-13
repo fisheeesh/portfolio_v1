@@ -91,29 +91,24 @@ export default function Hero() {
                     </div>
 
                     <div className='flex-1 flex justify-center'>
-                        <motion.div
-                            variants={fadeIn}
-                            initial="hidden"
-                            whileInView="visible"
-                            viewport={{ once: true }}
-                        >
-                            <div className='relative w-[285px] h-[300px] group'>
-                                <Image
-                                    src="/assets/syp.svg"
-                                    alt="syp"
-                                    width={285}
-                                    height={300}
-                                    className='absolute inset-0 group-hover:opacity-0'
-                                />
-                                <Image
-                                    src="/assets/yvl-syp.png"
-                                    alt="syp-yvl-hover"
-                                    width={285}
-                                    height={300}
-                                    className='absolute inset-0 opacity-0 group-hover:opacity-100'
-                                />
-                            </div>
-                        </motion.div>
+                        <div className='relative w-[285px] h-[300px] group'>
+                            <Image
+                                src="/assets/syp.svg"
+                                alt="syp"
+                                width={285}
+                                height={300}
+                                loading="eager"
+                                fetchPriority="high"
+                                className='absolute inset-0 group-hover:opacity-0'
+                            />
+                            <Image
+                                src="/assets/yvl-syp.webp"
+                                alt="syp-yvl-hover"
+                                width={285}
+                                height={300}
+                                className='absolute inset-0 opacity-0 group-hover:opacity-100'
+                            />
+                        </div>
                     </div>
                 </div>
 
